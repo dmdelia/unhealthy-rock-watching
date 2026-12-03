@@ -61,7 +61,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'en');
   assert.match(await page.locator('[data-support="title"]').first().innerText(), /Support ASTREA/i);
   await page.goto(ORIGIN + '/about.html');
-  assert.match(await page.locator('[data-i18n="contact_title"]').innerText(), /Technical exchange/);
+  assert.match(await page.locator('[data-i18n="contact_title"]').innerText(), /Technical exchange/i);
   assert.match(await page.locator('.as-contact-email').getAttribute('href'), /^mailto:contact@astreassp[.]de/);
   mkdirSync('qa-screenshots', {recursive:true});
   await page.goto(ORIGIN + '/index.html');
@@ -71,12 +71,12 @@ try {
   await page.goto(ORIGIN + '/research.html');
   assert.equal(await page.locator('.as-en').isVisible(), true);
   assert.equal(await page.locator('.as-de').isVisible(), false);
-  assert.match(await page.locator('.as-en h1').first().innerText(), /Engineering in progress/);
+  assert.match(await page.locator('.as-en h1').first().innerText(), /Engineering in progress/i);
   await page.goto(ORIGIN + '/privacy.html');
-  assert.match(await page.locator('.as-en h1').innerText(), /Privacy Policy/);
+  assert.match(await page.locator('.as-en h1').innerText(), /Privacy Policy/i);
   assert.equal(await page.locator('.as-de').isVisible(), false);
   await page.goto(ORIGIN + '/404.html');
-  assert.match(await page.locator('[data-404="title"]').innerText(), /Hello stranger/);
+  assert.match(await page.locator('[data-404="title"]').innerText(), /Hello stranger/i);
   await context.close();
   const mobile = await browser.newContext({locale:'de-DE',viewport:{width:375,height:850},reducedMotion:'reduce'});
   const mobilePage = await mobile.newPage();

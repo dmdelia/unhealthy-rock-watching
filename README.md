@@ -11,7 +11,9 @@ Static bilingual German/English website for ASTREA Solo Space Program, deployed 
 - `support/index.html`, `support/hardware.html`, `support/member.html`: Patreon support navigation
 - `privacy.html`: public-facing bilingual data-processing information; provider address and live-configuration reviews remain open
 - `impressum.html` is intentionally NOT published and NOT linked. A draft is preserved on branch `legal/imprint-draft-2026-10` until a valid address and review are available.
-- `assets/site.js`, `assets/support.js`, CSS files: shared static UI and DE/EN translations
+- `assets/site.css`: all page styles; `assets/brand.css` is no longer loaded here but stays for ASTREA WATCH
+- `assets/site.js`, `assets/support.js`: shared static UI and DE/EN translations
+- `assets/fonts/`: self-hosted Roboto subset (OFL); `assets/hero-limb.jpg`, `assets/transit-star.jpg`: generated illustrations, not photographs or observational data
 - `scripts/check_site.py`, `tests/browser-smoke.mjs`: static and Chromium QA
 - `tools/ticket-retention/`: tested Python **reference utility** for a separate home-hosted Discord bot
 
