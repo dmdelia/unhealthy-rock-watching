@@ -14,7 +14,6 @@
   
   
   <link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/aerospace.css">
   <link rel="icon" type="image/png" href="/favicon.png">
 
   <link rel="canonical" href="https://astreassp.de/">
@@ -31,126 +30,87 @@
 </head>
 <body data-page="index">
 <header class="site-header">
-  <a class="brand" href="https://astreassp.de/" aria-label="ASTREA SSP Startseite / Home">
-    <img class="brand-logo" src="https://astreassp.de/logo.png" alt="">
-    <span>ASTREA SSP</span>
-  </a>
+  <a class="brand" href="/" aria-label="ASTREA SSP Startseite / Home"><img class="brand-logo" src="/logo.png" alt=""><span>ASTREA</span></a>
   <button type="button" class="nav-toggle" aria-label="Open navigation" aria-expanded="false" data-i18n="menu">MENÜ</button>
   <nav class="nav">
-    <a class="active" href="https://astreassp.de/" data-i18n="nav_overview">Übersicht</a>
-    <a href="https://astreassp.de/projects" data-i18n="nav_projects">Systeme</a>
-    <a href="https://astreassp.de/about" data-i18n="nav_about">Das Programm</a>
-    <a href="https://watch.astreassp.de/" data-i18n="nav_watch">Watch</a>
-    <a href="https://astreassp.de/support">Support</a>
-    <a href="https://discord.gg/NRd868Dkj2" target="_blank" rel="noreferrer" data-i18n="nav_discord">Discord ↗</a>
-    <a class="nav-github" href="https://github.com/ASTREA-SSP" target="_blank" rel="noreferrer" data-i18n="nav_github">GitHub ↗</a>
+    <a href="/projects" data-i18n="nav_projects">Systeme</a>
+    <a href="/about" data-i18n="nav_about">Programm</a>
+    <a href="https://watch.astreassp.de/">Watch</a>
+    <a href="/support">Support</a>
+    <a href="https://discord.gg/NRd868Dkj2" target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://github.com/ASTREA-SSP" target="_blank" rel="noopener noreferrer">GitHub</a>
   </nav>
 </header>
 
 <main>
-  <section class="hero hero--dense reveal">
-    <div class="hero-grid"></div>
-    <div class="hero-copy">
-      <h1 data-i18n="hero_title">Raumfahrt.<br>Im Aufbau.</h1>
-      <p class="hero-lead" data-i18n="hero_lead">ASTREA ist ein Solo-Space-Programm mit Fokus auf dem Bau, Test und der Dokumentation von Raumfahrtsystemen und Astrophysik-Software.</p>
-      <div class="hero-actions">
-        <a class="button button-light" href="/projects" data-i18n="explore">Systeme ansehen <span>→</span></a>
-        <a class="text-link" href="/about" data-i18n="program_link">Zum Programm ↗</a>
-      </div>
-    </div>
-    <div class="hero-stage" aria-label="ICARUS-M1 Prototyp Avionikplatine">
-      <img class="esp32-photo" src="/assets/icarus-m1-board.svg" alt="Technische CAD-Ansicht der ICARUS-M1 Avionik-Prototypplatine" width="1216" height="828" fetchpriority="high">
-      </div>
-    </section>
+<section class="scene">
+  <img class="scene-media" src="/assets/hero-limb.jpg" alt="" width="2400" height="1500" fetchpriority="high">
+  <div class="scene-copy">
+    <h1 data-i18n="hero_title">Raumfahrt.<br>Im Aufbau.</h1>
+    <p data-i18n="hero_lead">Ein Solo-Raumfahrtprogramm aus Deutschland. Flughardware und Astrophysik-Software, gebaut von einer Person.</p>
+    <div class="actions"><a class="button" href="/projects" data-i18n="explore">Systeme ansehen</a></div>
+  </div>
+  <p class="scene-note" data-i18n="illustration">Illustration</p>
+</section>
 
-  <section class="as-project-document as-home-document"><h2 data-i18n="m1_home_title">Ein Blick in den Flugcomputer.</h2><p data-i18n="m1_home_copy">Die Komponenten unserer M-1 Prototypplatine, vom ESP32 bis zur unabhängigen Kameranutzlast. Technisch dokumentiert, nicht als fertige Mission inszeniert.</p><a href="/projects/icarus#avionics" data-i18n="m1_home_link">AVIONIK ENTDECKEN ↗</a></section>
+<section class="scene scene--board">
+  <img class="scene-media" src="/assets/icarus-m1-board.svg" width="1216" height="828" alt="CAD-Ansicht der ICARUS-M1 Avionik-Prototypplatine">
+  <div class="scene-copy">
+    <h2>ICARUS-RLV</h2>
+    <p data-i18n="ic_short">Testträger für Lageregelung und Bergung in der Stratosphäre. Stand: Konzept und Prototyp, noch nicht flugerprobt.</p>
+    <dl class="specs">
+      <div><dt data-i18n="compute">Rechner</dt><dd>ESP32 / FreeRTOS</dd></div>
+      <div><dt data-i18n="control">Regelung</dt><dd>RCS / Grid Fins</dd></div>
+      <div><dt data-i18n="recovery">Bergung</dt><dd>RTLS / Parachute</dd></div>
+    </dl>
+    <div class="actions"><a class="button" href="/projects/icarus#avionics" data-i18n="m1_link">Avionik ansehen</a><a class="button" href="/projects/icarus" data-i18n="project_details">Systemdetails</a></div>
+  </div>
+</section>
 
-  <section class="section intro intro--single">
-    <div class="intro-copy">
-      <h2 data-i18n="intro_title">Ein Programm.<br>Zwei technische Bereiche.</h2>
-      <p data-i18n="intro_copy">Das ASTREA Solo Space Program verbindet reale Flughardware und wissenschaftliche Datenverarbeitung in einem langfristigen Entwicklungsprogramm. ICARUS-RLV beschäftigt sich mit autonomen Flugsystemen. JOANUS mit computergestützter Astrophysik und Exoplanetensuche.</p>
-    </div>
-  </section>
+<section class="scene scene--star">
+  <img class="scene-media" src="/assets/transit-star.jpg" alt="" width="2400" height="1500" loading="lazy">
+  <div class="scene-copy">
+    <h2>JOANUS</h2>
+    <p data-i18n="jo_short">Sucht in TESS- und Kepler-Daten nach Transits von Exoplaneten. In Entwicklung, noch keine bestätigte Entdeckung.</p>
+    <dl class="specs">
+      <div><dt data-i18n="data">Daten</dt><dd>TESS / Kepler</dd></div>
+      <div><dt data-i18n="method">Methode</dt><dd>Box Least Squares</dd></div>
+      <div><dt data-i18n="output">Ausgabe</dt><dd>JSON</dd></div>
+    </dl>
+    <div class="actions"><a class="button" href="/projects/joanus" data-i18n="project_details">Systemdetails</a></div>
+  </div>
+  <p class="scene-note" data-i18n="illustration">Illustration</p>
+</section>
 
-  <section class="program-banner">
-    <div>
-      <h2 data-i18n="identity_title">Bauen. Testen.<br>Verstehen.</h2>
-    </div>
-    <p data-i18n="identity_copy">Ein von einer Person entwickeltes Engineering-Programm mit realen Systemen, messbaren Experimenten, Software und Iteration. Der Build ist öffentlich, weil die Entwicklung selbst Teil des Projekts ist.</p>
-  </section>
+<section class="block">
+  <div class="wrap">
+    <h2 data-i18n="roadmap_title">Vom Labortisch auf 40 Kilometer</h2>
+    <ol class="ascent">
+      <li class="current"><strong>0 km</strong><h3 data-i18n="arch">Architektur und Bench</h3><span class="state" data-i18n="now">Aktuell</span><p data-i18n="phase0copy">Flugsoftware, geplante Sensorfusion und Datenpipeline. Die Hardwareintegration ist noch nicht nachgewiesen.</p></li>
+      <li><strong>1 km</strong><h3 data-i18n="drops">Falltests</h3><span class="state" data-i18n="planned">Geplant</span><p data-i18n="phase1copy">Kontrollierte Abwürfe zur Prüfung von Flugzuständen, Grid Fins und Bergung.</p></li>
+      <li><strong>35 km</strong><h3 data-i18n="strato">Stratosphäre</h3><span class="state" data-i18n="planned">Geplant</span><p data-i18n="phase2copy">Zielbereich bis etwa 35 km mit vollständiger wissenschaftlicher Nutzlast.</p></li>
+      <li><strong>40 km</strong><h3 data-i18n="pinnacle">Höhenflug</h3><span class="state" data-i18n="long_term">Langfristig</span><p data-i18n="phase3copy">Zielbereich etwa 40 km, in extrem dünner Atmosphäre.</p></li>
+    </ol>
+  </div>
+</section>
 
-  <section class="project-feature dark">
-    <div class="project-image ic">
-      <div class="technical-lines"></div>
-      </div>
-    <div class="project-info">
-      <h2>ICARUS-RLV</h2>
-      <p data-i18n="ic_desc">Autonomer stratosphärischer Wiedereintritts-Testträger für Führung, Navigation, Regelung und Bergung.</p>
-      <dl class="spec-list">
-        <div><dt data-i18n="compute">RECHENWERK</dt><dd>ESP32 / C++ / FreeRTOS</dd></div>
-        <div><dt data-i18n="control">REGELUNG</dt><dd>RCS / Grid Fins / PID</dd></div>
-        <div><dt data-i18n="recovery">BERGUNG</dt><dd>RTLS / Parachute</dd></div>
-      </dl>
-      <a class="arrow-link" href="/projects/icarus#avionics" aria-label="ICARUS-M1 Avionik" data-i18n="m1_short_link">M-1 AVIONIK ↗</a><br><a class="arrow-link" href="/projects/icarus" data-i18n="project_details">Systemdetails <span>↗</span></a>
-    </div>
-  </section>
+<section class="block">
+  <div class="wrap split">
+    <h2 data-i18n="why_title">Warum das Ganze?</h2>
+    <div><p data-i18n="whycopy">ASTREA entstand, um etwas Reales zu bauen, den technischen Weg zu dokumentieren und über die nächsten Stationen meines Bildungswegs hinweg ernsthafte technische Arbeit aufzubauen. Die langfristige Richtung ist Raumfahrttechnik und irgendwann vielleicht eine Bewerbung bei der European Space Agency.</p><p><strong data-i18n="cool">Und ganz ehrlich: weil Raketen bauen und Exoplaneten jagen fucking geil ist. XD</strong></p></div>
+  </div>
+</section>
 
-  <section class="project-feature jo">
-    <div class="project-info">
-      <h2>JOANUS</h2>
-      <p data-i18n="jo_desc">Eine automatisierte Pipeline zur Entdeckung und Validierung von Exoplaneten auf Basis relativer Photometrie, BLS-Periodensuchen und automatisierter False-Positive-Prüfungen.</p>
-      <dl class="spec-list">
-        <div><dt data-i18n="data">DATEN</dt><dd>NASA / TESS / Kepler</dd></div>
-        <div><dt data-i18n="method">METHODE</dt><dd>BLS / Signal Processing</dd></div>
-        <div><dt data-i18n="output">AUSGABE</dt><dd>Candidate telemetry / JSON</dd></div>
-      </dl>
-      <a class="arrow-link" href="/projects/joanus" data-i18n="project_details">Systemdetails <span>↗</span></a>
-    </div>
-    <div class="project-image jo-img">
-      <img class="as-jo-preview" src="/assets/joanus-signal.svg" alt="Schematische JOANUS Transit-Lichtkurve, keine Messdaten" loading="lazy" width="1200" height="740">
-      </div>
-  </section>
-
-  <section class="section roadmap roadmap--single">
-    <div class="roadmap-main">
-      <h2 data-i18n="roadmap_title">Vom Bench-Test<br>bis zum Near-Space-Flug.</h2>
-      <div class="timeline">
-        <article class="current"><span data-i18n="phase0">PHASE 0 / AKTUELL</span><h3 data-i18n="arch">Architektur & Bench</h3><p data-i18n="phase0copy">Flugsoftware, Sensorfusion, Hardware-Interrupts und Modularisierung der Datenpipeline.</p></article>
-        <article><span data-i18n="phase1">PHASE 1 / GEPLANT</span><h3 data-i18n="drops">Lokale Falltests</h3><p data-i18n="phase1copy">Kontrollierte Abwürfe aus 1.000 m zur Validierung von Flugzuständen, Grid Fins und Bergung.</p></article>
-        <article><span data-i18n="phase2">PHASE 2 / GEPLANT</span><h3 data-i18n="strato">Stratosphärenmission</h3><p data-i18n="phase2copy">Zielbereich bis etwa 35 km mit vollständiger wissenschaftlicher Nutzlast.</p></article>
-        <article><span data-i18n="phase3">PHASE 3 / LANGFRISTIG</span><h3 data-i18n="pinnacle">Höhenflug</h3><p data-i18n="phase3copy">Zielbereich etwa 40 km unter Bedingungen extrem dünner Atmosphäre.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="mission-reason reveal">
-    <div>
-      <h2 data-i18n="why_title">Ein Solo-Programm<br>mit langem Horizont.</h2>
-    </div>
-    <div class="reason-copy">
-      <p data-i18n="whycopy">ASTREA entstand, um etwas Reales zu bauen, den technischen Weg zu dokumentieren und über die nächsten Stationen meines Bildungswegs hinweg ernsthafte technische Arbeit aufzubauen. Die langfristige Richtung ist Raumfahrttechnik und irgendwann vielleicht eine Bewerbung bei der European Space Agency.</p>
-      <p><em data-i18n="cool">Und ganz ehrlich: weil Raketen bauen und Exoplaneten jagen fucking geil ist. XD</em></p>
-    </div>
-  </section>
-
-  <section class="as-research-teaser" aria-labelledby="as-research-home-title"><div class="as-research-teaser-inner"><div><h2 id="as-research-home-title" data-i18n="research_teaser_title">Für Forschung und Lehre.</h2><p data-i18n="research_teaser_copy">Technische Schwerpunkte, Entwicklungsstand und Anknüpfungspunkte für einen fachlichen Austausch mit ASTREA SSP.</p></div><a class="button button-light" href="/research" data-i18n="research_teaser_link">Technisches Profil ansehen ↗</a></div></section>
-<section class="discord-strip reveal">
-    <div>
-      <h3 data-i18n="discord_cta">Verfolge ASTREA auf Discord.</h3>
-    </div>
-    <a class="button button-dark" href="https://discord.gg/NRd868Dkj2" target="_blank" rel="noreferrer" data-i18n="join_discord">Discord beitreten ↗</a>
-  </section>
-
-  <section class="statement">
-    <h2 data-i18n="statement">Bauen. Messen. Verifizieren.</h2>
-    <a class="button button-dark" href="/about" data-i18n="about_program">Über das Programm <span>→</span></a>
-  </section>
+<nav class="rows" aria-label="Mehr / More">
+  <a href="/about" data-i18n="about_program">Über das Programm</a>
+  <a href="/research" data-i18n="research_link">Forschung und Lehre</a>
+  <a href="https://discord.gg/NRd868Dkj2" target="_blank" rel="noopener noreferrer" data-i18n="join_discord">Discord beitreten</a>
+</nav>
 </main>
 
 <footer class="footer">
-  <span data-i18n="copyright">© 2026 ASTREA SOLO SPACE PROGRAM</span>
-  <div><a href="/projects" data-i18n="nav_projects">Systeme</a><a href="/about" data-i18n="nav_about">Das Programm</a><a href="https://github.com/ASTREA-SSP" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-  <div class="as-legal-links"><a href="/privacy" data-privacy-link>Datenschutz / Privacy</a></div>
+  <span data-i18n="copyright">© 2026 ASTREA Solo Space Program</span>
+  <div><a href="https://discord.gg/NRd868Dkj2" target="_blank" rel="noopener noreferrer">Discord</a><a href="https://github.com/ASTREA-SSP" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.youtube.com/@astreassp" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://x.com/AstreaSSP" target="_blank" rel="noopener noreferrer">X</a><a href="https://patreon.com/astreassp" target="_blank" rel="noopener noreferrer">Patreon</a><a href="mailto:contact@astreassp.de">contact@astreassp.de</a><a href="/privacy" data-privacy-link>Datenschutz / Privacy</a></div>
 </footer>
 <script src="/assets/site.js"></script>
 </body>
