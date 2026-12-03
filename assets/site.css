@@ -71,9 +71,19 @@ html[lang="de"] .as-en,html[lang="en"] .as-de{display:none!important}
   .scene--board{justify-content:flex-end}
   .scene--board .scene-media{right:0;width:100%;top:calc(var(--head) + 12px);height:36%}
   .scene--board .scene-copy{max-width:none;padding-top:42svh}
-  .scene--star .scene-media{object-position:72% top;height:68%}
+  .scene--star .scene-media{object-position:84% top;height:68%}
   .scene .button{flex:1 1 220px}
 }
+
+/* Scroll motion (assets/motion.js) */
+.transit.is-pinned{height:260vh;height:260svh}
+.transit.is-pinned>.scene{position:sticky;top:0;height:100vh;height:100svh}
+.planet{position:absolute;z-index:-1;left:0;top:0;border-radius:50%;background:#040303;will-change:transform}
+.curve{position:absolute;right:var(--pad);bottom:48px;width:min(360px,34vw);height:auto;overflow:visible}
+.curve path{fill:none;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.curve .ghost{stroke:#ffffff40;stroke-width:1}
+.curve text{fill:var(--muted);font-size:12px}
+@media(max-width:800px){.curve{top:calc(var(--head) + 4px);bottom:auto;width:46vw;padding:10px;background:#000c;overflow:hidden}.curve text{font-size:24px;fill:#fff}}
 
 /* Plain sections */
 .block{padding:clamp(80px,12vh,150px) var(--pad);border-top:1px solid var(--line)}
