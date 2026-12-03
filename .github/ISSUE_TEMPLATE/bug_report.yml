@@ -1,0 +1,62 @@
+name: Bug Report
+description: Report an internal bug for triage
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - P0 - Critical (System down / Blocker)
+        - P1 - High (Major feature broken, no workaround)
+        - P2 - Medium (Feature impaired, workaround exists)
+        - P3 - Low (Minor / Cosmetic)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Production
+        - Staging
+        - QA
+        - Local / Dev
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary & Expected vs. Actual
+      placeholder: |
+        What happened:
+        What was expected:
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Trace ID / Commit SHA
+      description: Paste stack traces, Sentry/Datadog links, or relevant commit hashes.
+      render: shell
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots / Additional Context
+      description: Attach screenshots, screen recordings, or test account details.
